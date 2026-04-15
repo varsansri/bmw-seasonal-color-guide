@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>BMW Seasonal Color & Ambient Light Guide — Best Combinations by Season</title>
+<meta name="description" content="Find the best BMW exterior color, ambient light, and wheel combination for every season. Winter, Spring, Summer, Autumn — full visual guide with pro tips. Free.">
+<meta name="keywords" content="BMW color combination guide, BMW ambient light colors, BMW seasonal colors, best BMW colors, BMW exterior color guide, BMW ambient lighting setup, BMW color combinations 2024">
+<link rel="canonical" href="https://varsansri.github.io/bmw-seasonal-color-guide/">
+<meta property="og:title" content="BMW Seasonal Color & Ambient Light Guide">
+<meta property="og:description" content="The best BMW color combinations for every season. Exterior, ambient light, and wheel combos — visual guide.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"BMW Seasonal Color Guide","description":"Visual guide to BMW exterior colors, ambient lighting, and wheel combinations by season.","url":"https://varsansri.github.io/bmw-seasonal-color-guide/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0"}}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#0a0a0f;--surface:#111118;--surface2:#181820;
+  --accent:#3d8eff;--accent-dim:rgba(61,142,255,0.09);--accent-border:rgba(61,142,255,0.28);
+  --text:#efefef;--muted:#6b6b80;--border:rgba(255,255,255,0.07);
+  --radius:14px;--ease:0.2s ease;
+}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;min-height:100vh;padding-bottom:76px;line-height:1.5}
+.wrap{max-width:500px;margin:0 auto;padding:16px 14px 32px}
+.header{text-align:center;padding:22px 0 18px}
+.badge{display:inline-block;background:var(--accent-dim);border:1px solid var(--accent-border);color:var(--accent);font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:4px 14px;border-radius:20px;margin-bottom:14px}
+h1{font-size:clamp(20px,5.5vw,26px);font-weight:800;line-height:1.25;margin-bottom:8px}
+h1 .hl{color:var(--accent)}
+.tagline{color:var(--muted);font-size:13px;max-width:320px;margin:0 auto}
+h2{font-size:13px;color:var(--muted);font-weight:400;margin-top:4px}
+/* Season selector */
+.season-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:14px}
+.season-btn{
+  border:1px solid var(--border);border-radius:12px;padding:16px 12px;
+  text-align:center;cursor:pointer;transition:all var(--ease);
+  -webkit-tap-highlight-color:transparent;background:var(--surface);
+}
+.season-btn:active{transform:scale(.97)}
+.season-btn .se{font-size:32px;display:block;margin-bottom:6px}
+.season-btn .sn{font-size:13px;font-weight:700;color:var(--text)}
+.season-btn .sd{font-size:11px;color:var(--muted);margin-top:2px}
+.season-btn.active{transform:scale(1.02)}
+/* Season specific colors */
+.season-btn.winter.active{border-color:rgba(176,224,255,0.6);background:rgba(176,224,255,0.08)}
+.season-btn.spring.active{border-color:rgba(144,238,144,0.6);background:rgba(144,238,144,0.08)}
+.season-btn.summer.active{border-color:rgba(255,215,0,0.6);background:rgba(255,215,0,0.08)}
+.season-btn.autumn.active{border-color:rgba(255,140,0,0.6);background:rgba(255,140,0,0.08)}
+/* Result card */
+.result{display:none;animation:fadeUp .35s ease}
+.result.show{display:block}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+/* Preview bar */
+.preview-bar{height:10px;border-radius:5px;margin-bottom:16px;transition:background 0.5s ease}
+/* Combo cards */
+.combo-section{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:18px;margin-bottom:12px}
+.combo-title{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
+.combo-row{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.combo-row:last-child{margin-bottom:0}
+.swatch{width:44px;height:44px;border-radius:10px;flex-shrink:0;border:1px solid rgba(255,255,255,0.1)}
+.combo-info{flex:1}
+.ci-label{font-size:10px;color:var(--muted);margin-bottom:3px;letter-spacing:.5px}
+.ci-name{font-size:14px;font-weight:700;color:var(--text)}
+.ci-hex{font-size:11px;color:var(--muted)}
+.combo-divider{border:none;border-top:1px solid var(--border);margin:12px 0}
+/* Mood badge */
+.mood-badge{display:inline-flex;align-items:center;gap:6px;padding:5px 14px;border-radius:20px;font-size:12px;font-weight:700;margin-bottom:14px}
+/* Alt combos */
+.alt-section{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:16px;margin-bottom:12px}
+.alt-title{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.alt-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.alt-card{background:var(--surface2);border-radius:10px;padding:12px}
+.alt-card .ac-label{font-size:10px;color:var(--muted);margin-bottom:6px}
+.alt-swatches{display:flex;gap:4px}
+.mini-swatch{width:20px;height:20px;border-radius:5px;border:1px solid rgba(255,255,255,0.1)}
+.alt-card .ac-name{font-size:11px;font-weight:600;color:var(--text);margin-top:6px}
+/* Pro tips */
+.tips-section{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:16px;margin-bottom:12px}
+.tip-item{display:flex;gap:10px;margin-bottom:10px;font-size:12px;line-height:1.5;color:var(--muted)}
+.tip-item:last-child{margin-bottom:0}
+.tip-item .ti{flex-shrink:0;font-size:16px}
+.tip-item strong{color:var(--text)}
+.tg-cta{background:linear-gradient(135deg,rgba(61,142,255,.07),rgba(61,142,255,.01));border:1px solid var(--accent-border);border-radius:var(--radius);padding:18px;margin-bottom:12px}
+.tg-title{font-size:14px;font-weight:700;margin-bottom:6px}
+.tg-body{font-size:12px;color:var(--muted);line-height:1.6;margin-bottom:14px}
+.tg-body strong{color:var(--accent)}
+.tg-btn{display:flex;align-items:center;justify-content:center;gap:8px;background:var(--accent);color:#fff;font-weight:800;font-size:13px;padding:12px 20px;border-radius:9px;text-decoration:none;transition:opacity var(--ease);-webkit-tap-highlight-color:transparent}
+.tg-btn:active{opacity:.85}
+.share-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:16px 18px;margin-bottom:12px}
+.share-label{font-size:10px;color:var(--muted);letter-spacing:2px;text-transform:uppercase;margin-bottom:12px}
+.share-btns{display:flex;gap:8px}
+.sb{flex:1;padding:10px;border-radius:8px;font-size:12px;font-weight:700;cursor:pointer;border:1px solid var(--border);background:var(--surface2);color:var(--text);transition:all var(--ease);text-align:center;-webkit-tap-highlight-color:transparent}
+.sb.wa{background:rgba(37,211,102,.08);border-color:rgba(37,211,102,.25);color:#25d366}
+.sb.cp{color:var(--accent);border-color:var(--accent-border)}
+.sb:active{transform:scale(.97)}
+.sticky{position:fixed;bottom:0;left:0;right:0;background:rgba(10,10,15,.96);border-top:1px solid var(--accent-border);padding:10px 16px;display:flex;align-items:center;gap:12px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);z-index:200}
+.sticky .st{font-size:11px;color:var(--muted);flex:1;line-height:1.4}
+.sticky .st strong{color:var(--accent);font-size:12px;display:block}
+.sticky-btn{background:var(--accent);color:#fff;font-weight:800;font-size:11px;padding:8px 14px;border-radius:8px;text-decoration:none;white-space:nowrap;-webkit-tap-highlight-color:transparent}
+footer{text-align:center;padding:12px;font-size:11px;color:var(--muted);opacity:.7}
+footer a{color:var(--accent);text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="header">
+    <div class="badge">🚗 BMW Color Guide</div>
+    <h1>BMW <span class="hl">Seasonal Color</span> & Light Guide</h1>
+    <h2>What colors and ambient lights suit each season?</h2>
+    <p class="tagline">Pick a season — get the perfect exterior color, ambient light, and wheel combo for your BMW.</p>
+  </header>
+
+  <div class="season-grid">
+    <button class="season-btn winter" onclick="selectSeason('winter',this)">
+      <span class="se">❄️</span><span class="sn">Winter</span><span class="sd">Dec – Feb</span>
+    </button>
+    <button class="season-btn spring" onclick="selectSeason('spring',this)">
+      <span class="se">🌸</span><span class="sn">Spring</span><span class="sd">Mar – May</span>
+    </button>
+    <button class="season-btn summer" onclick="selectSeason('summer',this)">
+      <span class="se">☀️</span><span class="sn">Summer</span><span class="sd">Jun – Aug</span>
+    </button>
+    <button class="season-btn autumn" onclick="selectSeason('autumn',this)">
+      <span class="se">🍂</span><span class="sn">Autumn</span><span class="sd">Sep – Nov</span>
+    </button>
+  </div>
+
+  <div class="result" id="result">
+    <div class="preview-bar" id="previewBar"></div>
+
+    <div class="combo-section">
+      <div class="combo-title">Recommended Combination</div>
+      <div class="mood-badge" id="moodBadge"></div>
+
+      <div class="combo-row">
+        <div class="swatch" id="extSwatch"></div>
+        <div class="combo-info">
+          <div class="ci-label">EXTERIOR COLOR</div>
+          <div class="ci-name" id="extName">—</div>
+          <div class="ci-hex" id="extHex">—</div>
+        </div>
+      </div>
+      <div class="combo-divider"></div>
+      <div class="combo-row">
+        <div class="swatch" id="ambSwatch" style="border-radius:50%"></div>
+        <div class="combo-info">
+          <div class="ci-label">AMBIENT LIGHT COLOR</div>
+          <div class="ci-name" id="ambName">—</div>
+          <div class="ci-hex" id="ambHex">—</div>
+        </div>
+      </div>
+      <div class="combo-divider"></div>
+      <div class="combo-row">
+        <div class="swatch" id="whlSwatch"></div>
+        <div class="combo-info">
+          <div class="ci-label">WHEEL FINISH</div>
+          <div class="ci-name" id="whlName">—</div>
+          <div class="ci-hex" id="whlHex">—</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="alt-section">
+      <div class="alt-title">2 Alternative Combos</div>
+      <div class="alt-grid" id="altGrid"></div>
+    </div>
+
+    <div class="tips-section">
+      <div class="combo-title">Pro Tips for This Season</div>
+      <div id="tipsList"></div>
+    </div>
+
+    <div class="tg-cta">
+      <div class="tg-title">BMW lifestyle meets smart money moves.</div>
+      <div class="tg-body">Love your BMW? Love it more when you can <strong>afford to upgrade it</strong>. DTB Academy covers trading signals, investment strategies, and income ideas — all free on Telegram.</div>
+      <a href="https://t.me/DTB_Academy" target="_blank" rel="noopener noreferrer" class="tg-btn">📊 Join DTB Academy Free →</a>
+    </div>
+
+    <div class="share-card">
+      <div class="share-label">Share this guide</div>
+      <div class="share-btns">
+        <button class="sb cp" onclick="copyLink(this)">📋 Copy Link</button>
+        <button class="sb wa" onclick="shareWA()">💬 WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>Free BMW guides by <a href="https://t.me/DTB_Academy" target="_blank" rel="noopener">DTB Academy</a> · Not affiliated with BMW AG</footer>
+</div>
+
+<div class="sticky">
+  <div class="st"><strong>📊 DTB Academy — Free</strong>Trading signals & money strategies →</div>
+  <a href="https://t.me/DTB_Academy" target="_blank" rel="noopener noreferrer" class="sticky-btn">Join Free</a>
+</div>
+
+<script>
+const seasons = {
+  winter:{
+    emoji:"❄️",mood:"Clean · Sharp · Minimal",moodColor:"#b0e0ff",moodBg:"rgba(176,224,255,0.12)",moodBorder:"rgba(176,224,255,0.3)",
+    bar:"linear-gradient(90deg,#b0e0ff,#7ec8e3,#4a90d9)",
+    exterior:{name:"Alpine White",hex:"#F5F5F0",desc:"BMW's cleanest, sharpest white — disappears into snow, looks immaculate"},
+    ambient:{name:"Ice Blue",hex:"#A8D8EA",desc:"Cool, calm, crisp — pairs perfectly with white and grey tones"},
+    wheel:{name:"Gloss Black",hex:"#1a1a1a",desc:"Maximum contrast against white — the winter classic"},
+    alts:[
+      {name:"Stealth Winter",colors:["#2d2d2d","#c8e6ff","#888"],labels:["Carbon Black","Arctic White light","Gunmetal"]},
+      {name:"Frost Silver",colors:["#C0C0C0","#E8F4F8","#e0e0e0"],labels:["Mineral Grey","Cool White light","Polished Silver"]},
+    ],
+    tips:[
+      {icon:"❄️",text:"<strong>Alpine White</strong> hides road salt and winter grime better than dark colours. Easier to maintain in winter."},
+      {icon:"💡",text:"Set ambient light to <strong>minimum brightness</strong> in winter — high brightness reflects off snow at night, reducing visibility."},
+      {icon:"🔵",text:"Cool blue or white ambient lighting <strong>reduces eye strain</strong> on dark winter mornings during the commute."},
+      {icon:"🛞",text:"If running winter tyres on steels, <strong>Gloss Black</strong> wheel covers are cheap and look intentional — not like a compromise."},
+    ]
+  },
+  spring:{
+    emoji:"🌸",mood:"Fresh · Vibrant · Optimistic",moodColor:"#90ee90",moodBg:"rgba(144,238,144,0.12)",moodBorder:"rgba(144,238,144,0.3)",
+    bar:"linear-gradient(90deg,#90ee90,#4fc3f7,#ce93d8)",
+    exterior:{name:"Portimao Blue",hex:"#1A3A5C",desc:"Vivid, deep blue — captures the energy of spring skies after winter grey"},
+    ambient:{name:"Soft Rose",hex:"#FFB7C5",desc:"Warm pink-rose glow — unexpected, beautiful, and very Instagram-worthy"},
+    wheel:{name:"Polished Silver",hex:"#C8C8C8",desc:"Light, fresh, catches spring sun perfectly against deep blue paint"},
+    alts:[
+      {name:"Garden Fresh",colors:["#4A7C59","#E8FFE8","#d4d4d4"],labels:["Sanremo Green","Mint light","Silver"]},
+      {name:"Sky Blue",colors:["#5B8DB8","#87CEEB","#f0f0f0"],labels:["Misano Blue","Sky Blue light","White Silver"]},
+    ],
+    tips:[
+      {icon:"🌸",text:"Spring is the season to <strong>try bold colours</strong>. Portimao Blue and Sanremo Green look breathtaking in spring light."},
+      {icon:"💡",text:"<strong>Warm pink or lilac ambient lighting</strong> pairs beautifully with blue or grey exterior — creates a premium, editorial feel inside."},
+      {icon:"🧹",text:"Spring light is harsh and shows everything — <strong>book a full detail</strong> after winter before switching to a lighter ambient colour scheme."},
+      {icon:"✨",text:"Increase ambient light to <strong>70% brightness</strong> in spring — longer days mean you'll enjoy it most during morning and evening drives."},
+    ]
+  },
+  summer:{
+    emoji:"☀️",mood:"Bold · Energetic · Turning Heads",moodColor:"#FFD700",moodBg:"rgba(255,215,0,0.10)",moodBorder:"rgba(255,215,0,0.30)",
+    bar:"linear-gradient(90deg,#FFD700,#FF6B35,#FF4057)",
+    exterior:{name:"Sao Paulo Yellow",hex:"#E8C200",desc:"The most unapologetic BMW colour — stops traffic, demands attention, impossible to ignore"},
+    ambient:{name:"Sunrise Orange",hex:"#FF8C42",desc:"Hot, bold, electric — matches summer energy and complements yellow or red exteriors"},
+    wheel:{name:"Matte Bronze",hex:"#8B6914",desc:"Earthy bronze against yellow creates a stunning contrast — surprisingly tasteful"},
+    alts:[
+      {name:"Red Hot",colors:["#CC0000","#FF6666","#1a1a1a"],labels:["Toronto Red","Warm Red light","Gloss Black"]},
+      {name:"Ocean Drive",colors:["#1E3A6E","#00CED1","#C0C0C0"],labels:["Misano Blue","Cyan light","Silver"]},
+    ],
+    tips:[
+      {icon:"☀️",text:"<strong>Light-coloured interiors + orange ambient</strong> create a yacht-like feeling in summer heat. Premium and airy."},
+      {icon:"🌡️",text:"Dark exterior colours like Black absorb heat — on hot summer days, <strong>lighter exterior colours</strong> keep interior 4–8°C cooler."},
+      {icon:"💡",text:"Summer evening drives: set ambient to <strong>deep orange or coral</strong> at 40% brightness — golden hour vibes inside the cabin."},
+      {icon:"🛞",text:"<strong>Bronze or gold wheels</strong> are a summer-specific statement. Too bold for winter, perfect for summer shows and meets."},
+    ]
+  },
+  autumn:{
+    emoji:"🍂",mood:"Moody · Rich · Distinctive",moodColor:"#FF8C00",moodBg:"rgba(255,140,0,0.10)",moodBorder:"rgba(255,140,0,0.30)",
+    bar:"linear-gradient(90deg,#8B4513,#FF8C00,#6B238E)",
+    exterior:{name:"Twilight Purple",hex:"#4A2C6E",desc:"Deep, mysterious, rare — one of BMW's most underrated colours, stunning in autumn light"},
+    ambient:{name:"Amber",hex:"#FFBF00",desc:"Rich amber glow mirrors falling leaves — warm, moody, deeply satisfying"},
+    wheel:{name:"Dark Bronze",hex:"#5C3A1E",desc:"Brown-bronze tones echo the season — cohesive and intentional"},
+    alts:[
+      {name:"Classic Autumn",colors:["#1a1a1a","#CC6600","#4A4A4A"],labels:["Jet Black","Burnt Orange light","Gunmetal"]},
+      {name:"Harvest",colors:["#7B5B3A","#FFD700","#8B6914"],labels:["Frozen Orange","Gold light","Bronze"]},
+    ],
+    tips:[
+      {icon:"🍂",text:"Autumn light is <strong>golden and low-angle</strong> — it makes dark colours like Twilight Purple and Carbon Black look absolutely cinematic."},
+      {icon:"💡",text:"<strong>Amber and copper ambient lighting</strong> at 50–60% creates the cosiest interior feel for autumn evening drives."},
+      {icon:"🌧️",text:"Autumn means rain — <strong>ceramic coating</strong> applied now will keep your paint looking this good through winter too."},
+      {icon:"📸",text:"Autumn is the best season for <strong>BMW photography</strong> — find a tree-lined road with falling leaves. Any BMW looks legendary."},
+    ]
+  }
+};
+
+let currentSeason = null;
+
+function selectSeason(s, btn){
+  document.querySelectorAll('.season-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  currentSeason = s;
+  const d = seasons[s];
+
+  document.getElementById('previewBar').style.background = d.bar;
+
+  const mb = document.getElementById('moodBadge');
+  mb.textContent = d.emoji + ' ' + d.mood;
+  mb.style.cssText = `background:${d.moodBg};border:1px solid ${d.moodBorder};color:${d.moodColor}`;
+
+  document.getElementById('extSwatch').style.background = d.exterior.hex;
+  document.getElementById('extName').textContent = d.exterior.name;
+  document.getElementById('extHex').textContent = d.exterior.hex + ' — ' + d.exterior.desc;
+
+  document.getElementById('ambSwatch').style.background = d.ambient.hex;
+  document.getElementById('ambName').textContent = d.ambient.name;
+  document.getElementById('ambHex').textContent = d.ambient.hex + ' — ' + d.ambient.desc;
+
+  document.getElementById('whlSwatch').style.background = d.wheel.hex;
+  document.getElementById('whlName').textContent = d.wheel.name;
+  document.getElementById('whlHex').textContent = d.wheel.hex + ' — ' + d.wheel.desc;
+
+  // Alts
+  const ag = document.getElementById('altGrid');
+  ag.innerHTML = d.alts.map(a => `
+    <div class="alt-card">
+      <div class="ac-label">${a.name}</div>
+      <div class="alt-swatches">${a.colors.map(c=>`<div class="mini-swatch" style="background:${c}"></div>`).join('')}</div>
+      <div class="ac-name">${a.labels.join(' + ')}</div>
+    </div>`).join('');
+
+  // Tips
+  document.getElementById('tipsList').innerHTML = d.tips.map(t =>
+    `<div class="tip-item"><span class="ti">${t.icon}</span><span>${t.text}</span></div>`).join('');
+
+  const res = document.getElementById('result');
+  res.classList.add('show');
+  res.style.display = 'block';
+  setTimeout(() => res.scrollIntoView({behavior:'smooth',block:'nearest'}), 50);
+}
+
+function copyLink(btn){
+  navigator.clipboard.writeText(window.location.href).then(()=>{
+    btn.textContent='✓ Copied!';
+    btn.style.cssText='background:rgba(61,142,255,.1);border-color:rgba(61,142,255,.3);color:#3d8eff';
+    setTimeout(()=>{btn.textContent='📋 Copy Link';btn.style.cssText='';},2200);
+  });
+}
+function shareWA(){
+  const sname = currentSeason ? seasons[currentSeason].emoji + ' ' + currentSeason : 'seasonal';
+  const msg = encodeURIComponent(`Found this free BMW color combo guide for ${sname} — actually good: ${window.location.href} 🚗🔥`);
+  window.open('https://wa.me/?text='+msg,'_blank');
+}
+</script>
+</body>
+</html>
